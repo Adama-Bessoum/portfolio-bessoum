@@ -1,0 +1,112 @@
+body {
+    font-family:  Arial, sans-serif;
+    font-size: 20px;
+    line-height: 20px;
+}
+header {
+    background-color: blue;
+    padding: 20px;
+    text-align: center;
+}
+nav a {
+     text-decoration: none;
+    color: white;
+        margin: 40px;   
+}
+a:hover {
+    color: brown;
+    background-color: yellowgreen;
+}
+.photo {
+    border-radius: 800px;
+    display: block;
+    margin: auto;
+    justify-content: center;
+}
+h1 {
+     color: blue;
+    text-align: center;
+    padding: 10px;
+    background-color: black;
+    width: 50%;
+    margin: auto;
+    margin-top: 40px;
+}
+h2,h3 {
+    color: blue;
+    text-align: center;
+    padding: 10px;
+    background-color: black;
+    width: 25%;
+    margin: auto;
+    margin-top: 40px;
+    
+
+}
+ul {
+  
+    text-align: center;
+  list-style-position: inside; 
+
+}
+p a {
+    text-decoration: none;
+}
+
+.ada {
+    text-align: center;
+    text-decoration: none;
+}
+.comp{
+    text-align: center;
+}
+.ada a {
+    text-decoration: none;
+}
+button  {
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+   border: none;
+   padding: 10px;
+   border-radius: 5px;
+}
+button:hover{
+    color: brown
+}
+table{
+border-collapse:collapse ;
+    width:  80%;
+    margin: 100px;
+    text-align: center;
+    
+
+
+    
+}
+
+th,td{
+    border: solid black;
+    text-align: center;
+    padding:   10px;
+    margin-right: 100px;
+}
+thead{
+    background-color: gray;
+    padding: 200px;
+    color:white ;
+}
+
+.bas{
+    text-align: center;
+    background-color: rgb(255, 22, 22);
+    padding: 40px;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: large;
+}
+
+
+
+
+
